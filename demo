@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NU.WAVE Barber Shop | Augusta, GA</title>
+    <style>
+        /* Base Styles */
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #111;
+            color: #fff;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            margin: 0 0 15px 0;
+            text-transform: uppercase;
+        }
+        a {
+            text-decoration: none;
+            color: #fff;
+        }
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 50px 0;
+        }
+        
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background-color: #d4af37; /* Gold accent */
+            color: #000;
+            padding: 15px 35px;
+            font-size: 1.1em;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        .btn:hover {
+            background-color: #b5952f;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 85vh;
+            background: linear-gradient(rgba(17, 17, 17, 0.8), rgba(17, 17, 17, 0.8)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') center/cover;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3.8em;
+            letter-spacing: 2px;
+            color: #fff;
+        }
+        .hero p {
+            font-size: 1.2em;
+            max-width: 650px;
+            margin: 0 auto 35px auto;
+            color: #ddd;
+        }
+
+        /* Services Section */
+        .services {
+            background-color: #1a1a1a;
+            text-align: center;
+        }
+        .services h2 {
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            color: #d4af37;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        .service-card {
+            background-color: #222;
+            padding: 30px 20px;
+            border-radius: 8px;
+            border: 1px solid #333;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: #d4af37;
+        }
+        .service-card h3 {
+            color: #fff;
+            font-size: 1.3em;
+        }
+        .service-card p {
+            color: #aaa;
+            font-size: 1em;
+            margin-bottom: 0;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            text-align: center;
+            background-color: #111;
+        }
+        .reviews h2 {
+            font-size: 2.5em;
+            color: #d4af37;
+            margin-bottom: 40px;
+        }
+        .review-box {
+            background-color: #1a1a1a;
+            padding: 35px;
+            margin-bottom: 25px;
+            border-left: 5px solid #d4af37;
+            font-style: italic;
+            border-radius: 0 8px 8px 0;
+        }
+        .review-box span {
+            display: block;
+            margin-top: 15px;
+            font-style: normal;
+            font-weight: bold;
+            color: #d4af37;
+            text-transform: uppercase;
+            font-size: 0.9em;
+            letter-spacing: 1px;
+        }
+
+        /* Footer / Location Section */
+        footer {
+            background-color: #0a0a0a;
+            border-top: 1px solid #222;
+            text-align: center;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            text-align: left;
+        }
+        .footer-col h3 {
+            color: #d4af37;
+            margin-bottom: 20px;
+        }
+        .footer-col p {
+            color: #ccc;
+            margin-bottom: 10px;
+        }
+        .map-container iframe {
+            width: 100%;
+            height: 250px;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        .bottom-cta {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #222;
+            text-align: center;
+        }
+        .bottom-cta p {
+            color: #777;
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+        
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5em; }
+            .hero p { font-size: 1em; padding: 0 15px; }
+            .footer-grid { text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Crisp Fades. Classic Service.</h1>
+            <p>Augusta's premier kid-friendly barber shop, located right in Cherokee Shopping Center. Precision cuts for the whole family.</p>
+            <a href="tel:7068771518" class="btn">Call to Book</a>
+        </div>
+    </header>
+
+    <section class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3>Men's Haircut</h3>
+                    <p>Precision cuts tailored to your personal style.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Young Men & Boys</h3>
+                    <p>Kid-friendly cuts in a relaxed environment.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Hot Towel Shave</h3>
+                    <p>Traditional straight razor shave with soothing hot towels.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Graphic Designs</h3>
+                    <p>Custom carved shapes and unique hair art.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews">
+        <div class="container">
+            <h2>Word on the Street</h2>
+            <div class="review-box">
+                "First time customer great experience excellent fade come check them out.."
+                <span>– Real Google Reviewer</span>
+            </div>
+            <div class="review-box">
+                "Excellent service and so down to earth!"
+                <span>– Real Google Reviewer</span>
+            </div>
+            <div class="review-box">
+                "A place to bring the boys to get a hair cut."
+                <span>– Real Google Reviewer</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Location & Contact</h3>
+                    <p><strong>NU.WAVE Barber Shop</strong><br>
+                    2625 Deans Bridge Rd Lot 9<br>
+                    Augusta, GA 30906<br>
+                    Cherokee Shopping Center</p>
+                    <p style="margin-top: 15px;">Phone: <a href="tel:7068771518" style="color: #d4af37; font-weight: bold; font-size: 1.1em;">(706) 877-1518</a></p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Hours</h3>
+                    <p><strong>Mon - Fri:</strong> 9:00 AM - 7:00 PM<br>
+                    <strong>Saturday:</strong> 8:00 AM - 5:00 PM<br>
+                    <strong>Sunday:</strong> Closed</p>
+                </div>
+
+                <div class="footer-col map-container">
+                    <iframe src="https://maps.google.com/maps?q=2625+Deans+Bridge+Rd,+Augusta,+GA+30906&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            
+            <div class="bottom-cta">
+                <a href="tel:7068771518" class="btn">Call Now to Book</a>
+                <p>&copy; 2026 NU.WAVE Barber Shop. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
