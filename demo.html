@@ -6,6 +6,9 @@
     <title>NU.WAVE Barber Shop | Augusta, GA</title>
     <style>
         /* Base Styles */
+        * {
+            box-sizing: border-box;
+        }
         body {
             margin: 0;
             font-family: 'Helvetica Neue', Arial, sans-serif;
@@ -13,7 +16,7 @@
             color: #fff;
             line-height: 1.6;
         }
-        h1, h2, h3 {
+        h1, h2, h3, h4 {
             margin: 0 0 15px 0;
             text-transform: uppercase;
         }
@@ -50,7 +53,7 @@
         /* Hero Section */
         .hero {
             height: 85vh;
-            background: linear-gradient(rgba(17, 17, 17, 0.8), rgba(17, 17, 17, 0.8)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') center/cover;
+            background: linear-gradient(rgba(17, 17, 17, 0.82), rgba(17, 17, 17, 0.82)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') center/cover;
             display: flex;
             align-items: center;
             text-align: center;
@@ -67,46 +70,106 @@
             color: #ddd;
         }
 
-        /* Services Section */
-        .services {
-            background-color: #1a1a1a;
+        /* Types of Cuts Section */
+        .cuts-section {
+            background-color: #161616;
+            text-align: center;
+            border-bottom: 1px solid #222;
+        }
+        .cuts-section h2 {
+            font-size: 2.5em;
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+        .cuts-subtitle {
+            color: #aaa;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+        .cuts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            text-align: left;
+        }
+        .cut-card {
+            background-color: #222;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #d4af37;
+        }
+        .cut-card h3 {
+            font-size: 1.2em;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        .cut-card p {
+            color: #aaa;
+            font-size: 0.95em;
+            margin: 0;
+        }
+
+        /* Before & After Section (Empty Placeholders) */
+        .before-after-section {
+            background-color: #111;
             text-align: center;
         }
-        .services h2 {
+        .before-after-section h2 {
             font-size: 2.5em;
-            margin-bottom: 40px;
             color: #d4af37;
+            margin-bottom: 10px;
         }
-        .service-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 25px;
-        }
-        .service-card {
-            background-color: #222;
-            padding: 30px 20px;
-            border-radius: 8px;
-            border: 1px solid #333;
-            transition: transform 0.3s ease, border-color 0.3s ease;
-        }
-        .service-card:hover {
-            transform: translateY(-5px);
-            border-color: #d4af37;
-        }
-        .service-card h3 {
-            color: #fff;
-            font-size: 1.3em;
-        }
-        .service-card p {
+        .before-after-section p.section-sub {
             color: #aaa;
-            font-size: 1em;
-            margin-bottom: 0;
+            margin-bottom: 40px;
+        }
+        .ba-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .ba-card {
+            background-color: #1a1a1a;
+            border: 2px dashed #333;
+            border-radius: 8px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 280px;
+        }
+        .ba-images-container {
+            display: flex;
+            width: 100%;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        .ba-box {
+            flex: 1;
+            height: 180px;
+            background-color: #222;
+            border: 1px solid #333;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            font-size: 0.9em;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .ba-title {
+            color: #fff;
+            font-weight: bold;
+            font-size: 1.1em;
         }
 
         /* Reviews Section */
         .reviews {
             text-align: center;
-            background-color: #111;
+            background-color: #161616;
+            border-top: 1px solid #222;
         }
         .reviews h2 {
             font-size: 2.5em;
@@ -114,12 +177,13 @@
             margin-bottom: 40px;
         }
         .review-box {
-            background-color: #1a1a1a;
-            padding: 35px;
-            margin-bottom: 25px;
+            background-color: #222;
+            padding: 30px;
+            margin-bottom: 20px;
             border-left: 5px solid #d4af37;
             font-style: italic;
             border-radius: 0 8px 8px 0;
+            text-align: left;
         }
         .review-box span {
             display: block;
@@ -128,7 +192,7 @@
             font-weight: bold;
             color: #d4af37;
             text-transform: uppercase;
-            font-size: 0.9em;
+            font-size: 0.85em;
             letter-spacing: 1px;
         }
 
@@ -136,11 +200,10 @@
         footer {
             background-color: #0a0a0a;
             border-top: 1px solid #222;
-            text-align: center;
         }
         .footer-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 40px;
             text-align: left;
         }
@@ -166,7 +229,7 @@
             text-align: center;
         }
         .bottom-cta p {
-            color: #777;
+            color: #666;
             margin-top: 15px;
             font-size: 0.9em;
         }
@@ -176,6 +239,8 @@
             .hero h1 { font-size: 2.5em; }
             .hero p { font-size: 1em; padding: 0 15px; }
             .footer-grid { text-align: center; }
+            .cut-card { text-align: center; }
+            .review-box { text-align: center; }
         }
     </style>
 </head>
@@ -189,25 +254,68 @@
         </div>
     </header>
 
-    <section class="services">
+    <section class="cuts-section">
         <div class="container">
-            <h2>Our Services</h2>
-            <div class="service-grid">
-                <div class="service-card">
-                    <h3>Men's Haircut</h3>
-                    <p>Precision cuts tailored to your personal style.</p>
+            <h2>Types of Cuts We Do</h2>
+            <p class="cuts-subtitle">Master craftsmanship for all hair types and styles</p>
+            
+            <div class="cuts-grid">
+                <div class="cut-card">
+                    <h3>Skin & Bald Fades</h3>
+                    <p>Clean, seamless gradients down to the skin—low, mid, or high fades with sharp alignment.</p>
                 </div>
-                <div class="service-card">
-                    <h3>Young Men & Boys</h3>
-                    <p>Kid-friendly cuts in a relaxed environment.</p>
+                <div class="cut-card">
+                    <h3>Taper Fades</h3>
+                    <p>Subtle fade detailing around the temples and neckline, keeping full volume on top.</p>
                 </div>
-                <div class="service-card">
-                    <h3>Hot Towel Shave</h3>
-                    <p>Traditional straight razor shave with soothing hot towels.</p>
+                <div class="cut-card">
+                    <h3>Line-Ups & Shape-Ups</h3>
+                    <p>Crisp razor-sharp edges around the hairline, beard, and neck to keep your style fresh.</p>
                 </div>
-                <div class="service-card">
-                    <h3>Graphic Designs</h3>
-                    <p>Custom carved shapes and unique hair art.</p>
+                <div class="cut-card">
+                    <h3>Graphic Hair Designs</h3>
+                    <p>Custom freestyle graphics, patterns, lines, and artistic hair carving.</p>
+                </div>
+                <div class="cut-card">
+                    <h3>Kid-Friendly Cuts</h3>
+                    <p>Patient, friendly service for young boys and teens in a comfortable environment.</p>
+                </div>
+                <div class="cut-card">
+                    <h3>Beard Care & Hot Towel Shaves</h3>
+                    <p>Beard sculpts, razor lineups, and traditional hot towel steam shaves.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="before-after-section">
+        <div class="container">
+            <h2>Before & After</h2>
+            <p class="section-sub">See the transformations done right here at NU.WAVE</p>
+            
+            <div class="ba-grid">
+                <div class="ba-card">
+                    <div class="ba-images-container">
+                        <div class="ba-box">Before</div>
+                        <div class="ba-box">After</div>
+                    </div>
+                    <div class="ba-title">Fade Transformation</div>
+                </div>
+
+                <div class="ba-card">
+                    <div class="ba-images-container">
+                        <div class="ba-box">Before</div>
+                        <div class="ba-box">After</div>
+                    </div>
+                    <div class="ba-title">Beard & Hair Shape-Up</div>
+                </div>
+
+                <div class="ba-card">
+                    <div class="ba-images-container">
+                        <div class="ba-box">Before</div>
+                        <div class="ba-box">After</div>
+                    </div>
+                    <div class="ba-title">Kid's Specialty Cut</div>
                 </div>
             </div>
         </div>
@@ -244,20 +352,20 @@
                 </div>
                 
                 <div class="footer-col">
-                    <h3>Hours</h3>
+                    <h3>Hours of Operation</h3>
                     <p><strong>Mon - Fri:</strong> 9:00 AM - 7:00 PM<br>
                     <strong>Saturday:</strong> 8:00 AM - 5:00 PM<br>
                     <strong>Sunday:</strong> Closed</p>
                 </div>
 
                 <div class="footer-col map-container">
-                    <iframe src="https://maps.google.com/maps?q=2625+Deans+Bridge+Rd,+Augusta,+GA+30906&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy"></iframe>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3336.5684781420785!2d-82.02983802359483!3d33.43452685002081!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f9cb389f41b3e5%3A0xb3e64f8ca8f54bc2!2s2625%20Deans%20Bridge%20Rd%20%239%2C%20Augusta%2C%20GA%2030906!5e0!3m2!1sen!2sus!4f13.1!3m2!1m1!2zMzPCsDI2JzA0LjMiTiA4MsKwMDEn3OC4MiJX!5e0!3m2!1sen!2sus!4f13.1" allowfullscreen="" loading="lazy"></iframe>
                 </div>
             </div>
             
             <div class="bottom-cta">
                 <a href="tel:7068771518" class="btn">Call Now to Book</a>
-                <p>&copy; 2026 NU.WAVE Barber Shop. All Rights Reserved.</p>
+                <p>© NU.WAVE Barber Shop. All Rights Reserved.</p>
             </div>
         </div>
     </footer>
